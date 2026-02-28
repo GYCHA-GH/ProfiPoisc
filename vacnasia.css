@@ -1,0 +1,879 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+*{
+    font-family: "Inter", sans-serif;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+    background-color: #fafafa;
+}
+
+header{
+  left: 0;
+  right: 0;
+  background-color: #26405B;
+  height: 50px;
+}
+.profi{
+  display: none;
+  width: 220px;
+}
+.profi a{
+  font-size: 2rem;
+  color: white;
+}
+.container{
+  display: block;
+  margin: 0px auto;
+  max-width: 1210px;
+  height: 50px;
+}
+
+.navL{
+float: left;
+display: flex;
+margin-top: 10px;
+height: 50px;
+width: auto;
+}
+.navL a{
+padding-right: 20px;
+color: white;
+font-size: 1.3rem;
+}
+.navR{
+float: right;
+display: flex;
+margin-top: 10px;
+height: 50px;
+width: auto;
+}
+.navR a{
+color: white;
+font-size: 1.3rem;
+padding-left: 30px;
+}
+
+  .container4{
+    margin-top: 10px;
+    width: 100%;
+    height: 531px;
+    background-color: #26405B;
+  }
+  .futer{
+    padding-top: 60px;
+    display: flex;
+    margin: 0px auto;
+    width: 1274px;
+    height: 300px;
+    transition: 1s;
+    border-bottom:solid #a9a9a9 ;
+  }
+  .futer li{
+    list-style: none;
+  
+  }
+  .futerA{
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 2.5rem;
+  }
+  .futerA2{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.3rem;
+    line-height: 35px;
+  }
+  .futer ul{
+    padding-top: 20px;
+  }
+  .futerA2:hover{
+    text-decoration: underline dotted;
+  }
+  .futerA3{
+    font-weight: 700;
+    margin-left: 100px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 2.5rem;
+  }
+  .ul{
+    margin-left: 100px;
+  }
+  .futerA4{
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 2.5rem;
+  }
+  .prilogenie{
+    margin-left: 112px;
+  }
+  .qr{
+    margin-left: 60px;
+  }
+  .prilogenie img{
+    margin-top: 20px;
+  }
+  .futer2{
+    padding-top: 60px;
+    display: flex;
+    margin: 0px auto;
+    width: 1274px;
+    height: 100px;
+    transition: 1s;
+  }
+  .futer2 a{
+    text-decoration: none;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+  .futer2 p{
+    color: rgb(177, 177, 177);
+    font-size: 0.8rem;
+    margin-left: 32px;
+    margin-top: 10px;
+  }
+  .futer2 img{
+    padding-left: 15px;
+    cursor: pointer;
+  }
+  .watsapp{
+    margin-left: 400px;
+  }
+
+.container2{
+    display: block;
+    margin: 0px auto;
+    max-width: 1274px;
+    height: 300px;
+}
+.vac{
+  float: left;
+  padding: 20px;
+  width: 770px;
+  height: 260px;
+  background-color: rgb(255, 255, 255);
+  margin-top: 50px;
+  border-radius: 10px;
+}
+.vac h2{
+  margin-top: 20px;
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+.vac p{
+  margin-top: 20px;
+  font-size: 1.5rem;
+}
+.compani{
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-direction: column;
+  float: right;
+  margin-top: 50px;
+  height: 260px;
+  width: 360px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  padding: 20px;
+}
+.compani a{
+  margin-top: 10px;
+  color: black;
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+
+.container3{
+    display: block;
+    margin: 100px auto;
+    max-width: 1274px;
+    height: 1300px;
+}
+.info{
+  width: 750px;
+  background-color: rgb(255, 255, 255);
+  float: left;
+  padding: 30px;
+  border-radius: 10px;
+}
+.info p{
+  font-size: 1.1rem;
+}
+.info samp{
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.info h3{
+  padding-top:30px;
+  padding-bottom:30px;
+}
+.info ul{
+  margin-left: 20px;
+  font-size: 1.1rem;
+
+}
+
+.otziv{
+  display: flex;
+}
+.otziv p{
+  margin-top: 23px;
+  font-weight: 700;
+  font-size: 20px;
+}
+.otziv img{
+  margin-left: 10px;
+}
+.spam{
+  float: right;
+  width: 400px;
+  height: 830px;
+  background-color: rgb(20, 205, 229);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: #eeeded;
+  font-weight: 700;
+  border-radius: 10px;
+}
+.adres{
+    margin-left: auto;
+    margin-right: auto;
+    width: 1274px;
+    height: 80px;
+    align-items: center;
+    display: flex;
+
+}
+.adres a{
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: black;
+}
+.map_container{
+  max-width: 1274px;
+  margin: 0 auto;
+}
+.map{
+    display: block;
+    width: 780px;
+    height: 400px;
+    background-image: url(./img/map.png);
+    background-repeat: no-repeat;
+    margin-bottom: 50px;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 10px;
+}
+@media (max-width: 1300px){
+  .container{
+    max-width: 850px;
+  }
+  .container2{
+    max-width: 850px;
+    height: 300px;
+}
+.compani{
+  display: block;
+  float: left;
+  margin-top: 50px;
+  height: 260px;
+  width: 750px;
+}
+.spam{
+  display: none;
+  float: right;
+  width: 390px;
+  height: 830px;
+}
+.map{
+  display: block;
+  margin: 10px auto;
+  width: 750px;
+  height: 500px;
+  background-color: rgb(0, 255, 255);
+}
+.container3{
+  display: block;
+  margin: 100px auto;
+  max-width: 1274px;
+  height: 830px;
+}
+  .info{
+  width: 780px;
+  background-color: rgb(255, 255, 255);
+  float: none;
+  padding: 20px;
+  margin: 0px auto;
+  }
+  .adres{
+    margin-top: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0px;
+    width: 750px;
+    height: 40px;
+}
+
+
+
+/*FUTER*/
+.futer{
+  float: none;
+  display: block;
+  margin: 0px auto;
+  width: 750px;
+  height: 600px;
+  transition: 1s;
+}
+.container4{
+  margin-top: 10px;
+  width: 100%;
+  height: 1000px;
+}
+.furerR{
+  float: right;
+  padding-bottom: 40px;
+}
+.futerL{
+  float: left;
+  padding-bottom: 40px;
+}
+.prilogenie{
+  margin-top: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 750px;
+  height: 300px;
+}
+.futerA4{
+  width: 252px;
+  margin-top: 30px;
+  float: left;
+}
+.futerA4 a{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 3rem;
+}
+.stor-qr{
+  float: right;
+}
+.qr{
+  margin-left: 20px;
+}
+.prilogenie img{
+  margin-top: 40px;
+}
+.futer2{
+  padding-top: 60px;
+  display: flex;
+  margin: 0px auto;
+  width: 750px;
+  height: 100px;
+  transition: 1s;
+}
+.futer2 a{
+  text-decoration: none;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+.futer2 p{
+  color: rgb(177, 177, 177);
+  font-size: 0.8rem;
+  margin-left: 32px;
+  margin-top: 10px;
+}
+.futer2 img{
+  padding-left: 15px;
+  cursor: pointer;
+}
+.watsapp{
+  margin-left: 1px;
+}
+
+}
+@media (max-width: 810px){
+  .container{
+    max-width: 710px;
+  }
+  .container2{
+    max-width: 710px;
+    height: 300px;
+}
+.compani{
+  display: block;
+  float: left;
+  margin-top: 50px;
+  height: 260px;
+  width: 710px;
+}
+.spam{
+  display: none;
+  float: right;
+  width: 390px;
+  height: 830px;
+}
+.container3{
+  display: block;
+  margin: 100px auto;
+  max-width: 1274px;
+  height: 710px;
+}
+  .info{
+  width: 710px;
+  background-color: rgb(255, 255, 255);
+  float: none;
+  padding: 20px;
+  margin: 0px auto;
+  }
+  .adres{
+    margin-top: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0px;
+    width: 710px;
+    height: 40px;
+}
+.map{
+  display: block;
+  margin: 10px auto;
+  width: 71-px;
+  height: 500px;
+}
+
+
+/*FUTER*/
+.futer{
+  float: none;
+  display: block;
+  margin: 0px auto;
+  width: 710px;
+  height: 400px;
+  transition: 1s;
+}
+.container4{
+  margin-top: 10px;
+  width: 100%;
+  height: 1000px;
+}
+.furerR{
+  float: right;
+  padding-bottom: 40px;
+}
+.futerL{
+  float: left;
+  padding-bottom: 40px;
+}
+.prilogenie{
+  display: none;
+  margin-top: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 750px;
+  height: 300px;
+}
+.futerA4{
+  width: 252px;
+  margin-top: 30px;
+  float: left;
+}
+.futerA4 a{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 3rem;
+}
+.stor-qr{
+  float: right;
+}
+.qr{
+  margin-left: 20px;
+}
+.prilogenie img{
+  margin-top: 40px;
+}
+.futer2{
+  padding-top: 60px;
+  display: flex;
+  margin: 0px auto;
+  width: 710px;
+  height: 100px;
+  transition: 1s;
+}
+.futer2 a{
+  text-decoration: none;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+.futer2 p{
+  color: rgb(177, 177, 177);
+  font-size: 0.8rem;
+  margin-left: 32px;
+  margin-top: 10px;
+}
+.futer2 img{
+  display: none;
+  padding-left: 15px;
+  cursor: pointer;
+}
+.watsapp{
+  margin-left: 1px;
+}
+
+}
+@media (max-width: 730px){
+  .vac{
+    float: none;
+    padding: 20px;
+    width: 500px;
+    height: 300px;
+    margin: 10px auto;
+    border-radius: 10px;
+  }
+  .vac h1{
+    font-size: 1.5rem;
+  }
+  .vac h2{
+    font-size: 1.6rem;
+  }
+  .vac p{
+    font-size: 1.3rem;
+  }
+  .profi{
+    padding-top: 8px;
+    display: block;
+    width: 220px;
+    margin-left: auto;
+    margin-right:auto ;
+  }
+  .profi a{
+    font-weight: 700;
+    font-size: 2rem;
+    color: white;
+  }
+  .container{
+    max-width: 710px;
+  }
+  .container2{
+    max-width: 710px;
+    height: 300px;
+}
+.compani{
+  display: block;
+  float: none;
+  margin: 0px auto;
+  height: 260px;
+  width: 500px;
+}
+.spam{
+  display: none;
+  float: right;
+  width: 390px;
+  height: 830px;
+}
+.container3{
+  display: block;
+  margin: 100px auto;
+  max-width: 540px;
+  height: 710px;
+}
+  .info{
+  width: 500px;
+  background-color: rgb(255, 255, 255);
+  float: none;
+  padding: 20px;
+  margin-top: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  }
+  .adres{
+    margin-top: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0px;
+    width: 520px;
+    height: 40px;
+}
+.map{
+  display: block;
+  margin: 10px auto;
+  width: 540px;
+  height: 500px;
+}
+.zmap{
+  width: 540px;
+}
+
+/*FUTER*/
+.futer{
+  float: none;
+  display: block;
+  margin: 0px auto;
+  width: 540px;
+  height: 600px;
+  transition: 1s;
+}
+.container4{
+  margin-top: 10px;
+  width: 100%;
+  height: 1000px;
+}
+.furerR{
+  width: 540px;
+  float: none;
+  padding-bottom: 40px;
+}
+.futerL{
+  width: 330px;
+  float: none;
+  padding-bottom: 40px;
+  margin: 0 auto;
+}
+.prilogenie{
+  display: none;
+  margin-top: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 750px;
+  height: 300px;
+}
+
+.futerA4{
+  width: 252px;
+  margin-top: 30px;
+  float: left;
+}
+
+.futerA4 a{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 3rem;
+}
+.stor-qr{
+  float: right;
+}
+.qr{
+  margin-left: 20px;
+}
+.prilogenie img{
+  margin-top: 40px;
+}
+.futer2{
+  padding-top: 60px;
+  display: flex;
+  margin: 0px auto;
+  width: 540px;
+  height: 100px;
+  transition: 1s;
+}
+.futer2 a{
+  text-decoration: none;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+.futer2 p{
+  color: rgb(177, 177, 177);
+  font-size: 0.8rem;
+  margin-left: 32px;
+  margin-top: 10px;
+}
+.futer2 img{
+  padding-left: 15px;
+  cursor: pointer;
+}
+.watsapp{
+  margin-left: 1px;
+}
+
+}
+@media (max-width: 550px){
+  .vac{
+    float: none;
+    padding: 20px;
+    width: 350px;
+    height: 300px;
+    margin: 10px auto;
+    border-radius: 10px;
+  }
+  .vac h1{
+    font-size: 1.5rem;
+  }
+  .vac h2{
+    font-size: 1.6rem;
+  }
+  .vac p{
+    font-size: 1.3rem;
+  }
+  .profi{
+    padding-top: 8px;
+    display: block;
+    width: 220px;
+    margin-left: auto;
+    margin-right:auto ;
+  }
+  .profi a{
+    font-weight: 700;
+    font-size: 2rem;
+    color: white;
+  }
+  .container{
+    max-width: 350px;
+  }
+  .container2{
+    max-width: 350px;
+    height: 300px;
+}
+.compani{
+  display: block;
+  float: none;
+  margin: 0px auto;
+  height: 260px;
+  width: 350px;
+}
+.spam{
+  display: none;
+  float: right;
+  width: 350px;
+  height: 830px;
+}
+.container3{
+  display: block;
+  margin: 100px auto;
+  max-width: 350px;
+  height: 710px;
+}
+  .info{
+  width: 350px;
+  background-color: rgb(255, 255, 255);
+  float: none;
+  padding: 20px;
+  margin-top: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  }
+  .adres{
+    margin-top: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0px;
+    width: 350px;
+    height: 40px;
+}
+.map{
+  display: block;
+  margin: 10px auto;
+  width: 350px;
+  height: 350px;
+}
+.zmap{
+  width: 350px;
+}
+
+/*FUTER*/
+.futer{
+  float: none;
+  display: block;
+  margin: 0px auto;
+  width: 350px;
+  height: 600px;
+  transition: 1s;
+}
+.container4{
+  margin-top: 90px;
+  width: 100%;
+  height: 1000px;
+}
+.furerR{
+  width: 300px;
+  float: left;
+  padding-bottom: 40px;
+}
+.futerL{
+  width: 300px;
+  float: none;
+  padding-bottom: 40px;
+  margin-left: 0px;
+}
+.ul{
+  margin-left: 0px;
+}
+.futerA3{
+  margin-left: 0px;
+}
+.prilogenie{
+  display: none;
+  margin-top: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 350px;
+  height: 300px;
+}
+
+.futerA4{
+  width: 252px;
+  margin-top: 30px;
+  float: left;
+}
+
+.futerA4 a{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 3rem;
+}
+.stor-qr{
+  float: right;
+}
+.qr{
+  margin-left: 20px;
+}
+.prilogenie img{
+  margin-top: 40px;
+}
+.futer2{
+  padding-top: 60px;
+  display: block;
+  margin: 0px auto;
+  width: 350px;
+  height: 100px;
+  transition: 1s;
+}
+.futer2 a{
+  text-decoration: none;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+.futer2 p{
+  color: rgb(177, 177, 177);
+  font-size: 0.8rem;
+  margin-left: 0px;
+  margin-top: 10px;
+}
+.futer2 img{
+  padding-left: 15px;
+  cursor: pointer;
+}
+.watsapp{
+  margin-left: 1px;
+}
+
+}

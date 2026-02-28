@@ -1,0 +1,670 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+*{
+    font-family: "Inter", sans-serif;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+body{
+    background-color: #fafafa;
+}
+.profiPoisc{
+  display: none;
+  width: 220px;
+}
+.profiPoisc a{
+  font-size: 2rem;
+  color: white;
+}
+
+header{
+    left: 0;
+    right: 0;
+    background-color: #26405B;
+    height: 50px;
+  }
+
+.navL{
+  float: left;
+  display: flex;
+  margin-top: 10px;
+  height: 50px;
+  width: auto;
+}
+.navL a{
+  padding-right: 20px;
+  color: white;
+  font-size: 1.3rem;
+}
+.navR{
+  float: right;
+  display: flex;
+  margin-top: 10px;
+  height: 50px;
+  width: auto;
+}
+.navR a{
+  color: white;
+  font-size: 1.3rem;
+  padding-left: 30px;
+}
+
+  .container{
+    display: block;
+    margin: 0px auto;
+    max-width: 1210px;
+    height: 50px;
+  }
+
+.conteiner2 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin: 0px auto;
+    width: 1274px;
+    height: 600px;
+}
+h1{
+    font-size: 4rem;
+    color: #26405B;
+    margin: 60px auto;
+    width: auto;
+}
+.profi{
+    width: 300px;
+    height: 170px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    flex: 1;
+    flex-basis: 30%;
+    margin: 20px;
+    cursor: pointer;
+    
+}
+.profi2{
+    width: 300px;
+    height: 170px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    flex: 1;
+    flex-basis: 30%;
+    margin: 20px;
+    cursor: pointer;
+    
+}
+.h{
+    width: 100;
+}
+.aa{
+    font-size: 1.3rem;
+    color: #26405B;
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-weight: 700;
+
+}
+.profi img{
+    float: right;
+    margin-right: 20px;
+    margin-top: 10px;
+}
+.profi2 img{
+  float: right;
+  margin-right: 20px;
+  margin-top: 10px;
+}
+.aa2{
+    margin-left: 20px;
+    margin-top: 55px;
+    position: absolute;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: black;
+}
+.aa3{
+    margin-left: 20px;
+    margin-top: 85px;
+    position: absolute;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: black;
+}
+.profi p{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 120px;
+    font-size: 0.8rem;
+    color: rgb(124, 124, 124);
+}
+.profi2 p{
+  position: absolute;
+  margin-left: 20px;
+  margin-top: 120px;
+  font-size: 0.8rem;
+  color: rgb(124, 124, 124);
+}
+.n{
+    display: flex;
+    margin: 60px auto;
+    width: 1274px;
+
+}
+.n a{
+    color: #26405B;
+    margin-left: 20px;
+    font-size: 1.2;
+}
+.container4{
+    margin-top: 1px;
+    width: 100%;
+    height: 531px;
+    background-color: #26405B;
+  }
+  .futer{
+    padding-top: 60px;
+    display: flex;
+    margin: 0px auto;
+    width: 1274px;
+    height: 300px;
+    transition: 1s;
+    border-bottom:solid #a9a9a9 ;
+  }
+  .futer li{
+    list-style: none;
+  
+  }
+  .futerA{
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 2.5rem;
+  }
+  .futerA2{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.3rem;
+    line-height: 35px;
+  }
+  .futer ul{
+    padding-top: 20px;
+  }
+  .futerA2:hover{
+    text-decoration: underline dotted;
+  }
+  .futerA3{
+    font-weight: 700;
+    margin-left: 100px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 2.5rem;
+  }
+  .ul{
+    margin-left: 100px;
+  }
+  .futerA4{
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 2.5rem;
+  }
+  .prilogenie{
+    margin-left: 112px;
+  }
+  .qr{
+    margin-left: 60px;
+  }
+  .prilogenie img{
+    margin-top: 20px;
+  }
+  .futer2{
+    padding-top: 60px;
+    display: flex;
+    margin: 0px auto;
+    width: 1274px;
+    height: 100px;
+    transition: 1s;
+  }
+  .futer2 a{
+    text-decoration: none;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+  .futer2 p{
+    color: rgb(177, 177, 177);
+    font-size: 0.8rem;
+    margin-left: 32px;
+    margin-top: 10px;
+  }
+  .futer2 img{
+    padding-left: 15px;
+    cursor: pointer;
+  }
+  .watsapp{
+    margin-left: 400px;
+  }
+@media (max-width: 1350px){
+  .container{
+      display: block;
+      margin: 0px auto;
+      max-width: 760px;
+      height: 50px;
+  }
+  .conteiner2 {
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: row;
+      margin: 0px auto;
+      max-width: 800px;
+      height: 600px;
+  }
+  .n{
+    margin-top: 500px;
+    width: 800px;
+  }
+  .h{
+    margin: 0px auto;
+    width: 760px;
+}
+.h h1{
+  font-size: 3rem;
+}
+.container4{
+  margin-top: 100px;
+  width: 100%;
+  height: 531px;
+  background-color: #26405B;
+}
+.futer{
+  padding-top: 60px;
+  display: flex;
+  margin: 0px auto;
+  max-width: 780px;
+  height: 300px;
+  transition: 1s;
+  border-bottom:solid #a9a9a9 ;
+}
+.futer li{
+  list-style: none;
+
+}
+.futerA{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 2.5rem;
+}
+.futerA2{
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.3rem;
+  line-height: 35px;
+}
+.futer ul{
+  padding-top: 20px;
+}
+.futerA2:hover{
+  text-decoration: underline dotted;
+}
+.futerA3{
+  font-weight: 700;
+  margin-left: 100px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 2.5rem;
+}
+.ul{
+  margin-left: 100px;
+}
+.futerA4{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 2.5rem;
+}
+.prilogenie{
+  display: none;
+  margin-left: 112px;
+}
+.qr{
+  display: none;
+  margin-left: 60px;
+}
+.prilogenie img{
+  margin-top: 20px;
+}
+.futer2{
+  padding-top: 60px;
+  display: flex;
+  margin: 0px auto;
+  width: 780px;
+  height: 100px;
+  transition: 1s;
+}
+.futer2 a{
+  text-decoration: none;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+.futer2 p{
+  color: rgb(177, 177, 177);
+  font-size: 0.8rem;
+  margin-left: 32px;
+  margin-top: 10px;
+}
+.futer2 img{
+  padding-left: 15px;
+  cursor: pointer;
+}
+.watsapp{
+  margin-left: 1px;
+}
+  }
+@media (max-width: 830px){
+  .container{
+    display: block;
+    margin: 0px auto;
+    max-width: 500px;
+    height: 50px;
+}
+.profiPoisc{
+  padding-top: 8px;
+  display: block;
+  width: 220px;
+  margin-left: auto;
+  margin-right:auto ;
+}
+.profiPoisc a{
+  font-weight: 700;
+  font-size: 2rem;
+  color: white;
+}
+.profi{
+  width: 410px;
+}
+.profi2{
+  width: 410px;
+}
+.conteiner2 {
+  padding-left: 20px;
+    display: block;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin: 0px auto;
+    max-width: 500px;
+    height: 600px;
+}
+.n{
+  margin-top: 1200px;
+  width: 500px;
+}
+.h{
+  margin: 0px auto;
+  width: 420px;
+  padding-left: 0px;
+}
+.h h1{
+font-size: 2rem;
+}
+.container4{
+  margin-top: 1px;
+  width: 100%;
+  height: auto;
+  background-color: #26405B;
+}
+.futer{
+  padding: 20px;
+  display: block;
+  margin: 0px auto;
+  width: 320px;
+  height: 480px;
+  transition: 1s;
+  border-bottom:solid #a9a9a9 ;
+}
+.futer li{
+  list-style: none;
+
+}
+.futerA{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 3rem;
+}
+.futerA2{
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  line-height: 35px;
+}
+.futer ul{
+  padding-top: 10px;
+}
+.futerA3{
+  margin-top: 40px;
+  font-weight: 700;
+  margin-left: 0px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 3rem;
+}
+.ul{
+  margin-left: 0px;
+}
+.futerA4{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 2rem;
+}
+.prilogenie{
+  margin-left: 40px;
+}
+.stor{
+  display: none;
+}
+.qr{
+  display: none;
+  margin-left: 60px;
+}
+.prilogenie img{
+  margin-top: 20px;
+  width: 220px;
+  height: 150px;
+}
+.prilogenie li{
+  display: none;
+}
+.futer2{
+  padding-top: 60px;
+  display: block;
+  margin: 0px auto;
+  width: 360px;
+  height: 100px;
+  transition: 1s;
+}
+.futer2 a{
+  text-decoration: none;
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.futer2 p{
+  color: rgb(177, 177, 177);
+  font-size: 0.8rem;
+  margin-left: 0px;
+  margin-top: 10px;
+}
+.futer2 img{
+  display: none;
+  padding-left: 15px;
+  cursor: pointer;
+  width: 35px;
+  height: 35px;
+}
+.watsapp{
+  margin-left: 30px;
+}
+}
+@media (max-width: 530px){
+  .navR{
+    display: none;
+  }
+  .navL{
+    display: none;
+  }
+  .container{
+    display: block;
+    margin: 0px auto;
+    width: 350px;
+    height: 50px;
+}
+.profiPoisc{
+  padding-top: 8px;
+  display: block;
+  width: 220px;
+  margin-left: auto;
+  margin-right:auto ;
+}
+.profiPoisc a{
+  font-weight: 700;
+  font-size: 2rem;
+  color: white;
+}
+.profi{
+  width: 330px;
+  margin: 0px 0px;
+}
+.aa{
+  font-size: 1.2rem;
+}
+.profi2{
+  width: 350px;
+  margin: 0px 0px;
+}
+.conteiner2 {
+  padding-left: 0px;
+    display: block;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin: 0px auto;
+    max-width: 330px;
+    height: 600px;
+}
+.n{
+  margin-top: 1000px;
+  width: 330px;
+}
+.h{
+  text-align: center;
+  justify-content: center;
+  margin: 0px auto;
+  width: 340px;
+  padding-left: 0px;
+}
+.h h1{
+font-size: 1.8rem;
+padding-left: 0px;
+}
+.container4{
+  margin-top: 1px;
+  width: 100%;
+  height: auto;
+  background-color: #26405B;
+}
+.futer{
+  padding: 20px;
+  display: block;
+  margin: 0px auto;
+  width: 320px;
+  height: 480px;
+  transition: 1s;
+  border-bottom:solid #a9a9a9 ;
+}
+.futer li{
+  list-style: none;
+
+}
+.futerA{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 2.5rem;
+}
+.futerA2{
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  line-height: 35px;
+}
+.futer ul{
+  padding-top: 10px;
+}
+.futerA3{
+  margin-top: 50px;
+  font-weight: 700;
+  margin-left: 0px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 2.5rem;
+}
+.ul{
+  margin-left: 0px;
+}
+.futerA4{
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 2rem;
+}
+.prilogenie{
+  margin-left: 40px;
+}
+.stor{
+  display: none;
+}
+.qr{
+  display: none;
+  margin-left: 60px;
+}
+.prilogenie img{
+  margin-top: 20px;
+  width: 220px;
+  height: 150px;
+}
+.prilogenie li{
+  display: none;
+}
+.futer2{
+  padding-top: 60px;
+  display: block;
+  margin: 0px auto;
+  width: 330px;
+  height: 100px;
+  transition: 1s;
+}
+.futer2 a{
+  text-decoration: none;
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.futer2 p{
+  color: rgb(177, 177, 177);
+  font-size: 0.8rem;
+  margin-left: 0px;
+  margin-top: 10px;
+}
+.futer2 img{
+  display: none;
+  padding-left: 15px;
+  cursor: pointer;
+  width: 35px;
+  height: 35px;
+}
+.watsapp{
+  margin-left: 30px;
+}
+}
